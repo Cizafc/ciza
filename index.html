@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <h1>Number Guesser</h1>
+    </header>
+
+    <p>Guess a number between 1 and 10</p>
+
+    <input type="text" id="p1" placeholder="Enter your Guess..."><br><br>
+    <button onclick="checkNumber()"> SUBMIT </button>
+    <p id="result"></p>
+    <script>
+        function checkNumber() {
+            let guess = document.getElementById('p1').value;
+            let element = document.getElementById('result')
+
+            if (guess == 2) {
+                element.textContent = 'correct'
+            }
+            else if (guess > 2) {
+                element.textContent = 'is not correct'
+            }
+            else {
+                element.textContent = 'incorrect'
+            }
+        }
+
+    </script>
+</body>
+
+</html>
